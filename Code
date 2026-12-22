@@ -1,0 +1,37 @@
+import sys
+import time
+
+def jalanin_lirik():
+    lirik = [
+        ("\nIt's too late i don't wanna lose ", 0.09, 0.8),
+        ("What's left of you ", 0.09, 0.6),
+        ("How am i supposed to tell you ", 0.07, 0.1),
+        ("I don't wanna see you with anyone but me? ", 0.08, 0.4),
+        ("Nobody gets me like ", 0.14, 0.2), 
+        ("You ", 0.1, 0.4),
+        ("How am i supposed to let you go? ", 0.07, 0.1), 
+        ("Only like myself when i'm with you ", 0.08, 0.4),
+        ("Nobody gets me you ", 0.14, 0.4), 
+        ("Do... ", 0.2, 2.4), 
+        ("You do ", 0.14, 0.2), 
+
+    ]
+
+    print("\n== Nobody Gets Me - SZA ==")
+    time.sleep(0.01)
+
+    for baris_lagu, delay_karakter, delay_setelah in lirik:
+
+        # Efek mengetik per karakter
+        for karakter in baris_lagu:
+            print(karakter, end="")
+            sys.stdout.flush()
+            time.sleep(delay_karakter)
+
+        # Jeda mengikuti perpindahan nada/lirik
+        time.sleep(delay_setelah)
+        print("")
+
+    print("// Code by Fanncode ")
+
+jalanin_lirik()
